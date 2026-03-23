@@ -1,0 +1,6 @@
+Phai goi registerOutParameter() truoc khi thuc thi vi:
+Cung cap kieu du lieu SQL cho bien ket qua
+Khai bao vi tri cua bien ket qua
+
+Kieu decimal trong SQL dang ky bang:
+Types.DECIMAL

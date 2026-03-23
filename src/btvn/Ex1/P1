@@ -1,0 +1,5 @@
+PreparedStatement duoc coi la tam khien chong SQL Injection vi compile truoc khi chay  va gia tri tham so duoc truyen vao duoc kiem tra truoc khi chay
+Khien input khong phai chuoi SQL
+
+Co che bien dich truoc co ich vi:
+-Du lieu khong the thay doi cau truc truy van

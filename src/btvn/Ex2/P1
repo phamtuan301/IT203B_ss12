@@ -1,0 +1,4 @@
+setDouble() va setInt() giup lap trinh vien khong can lo lang ve cac dinh dang dau cham hay dau phay cua he dieu hanh vi
+- Khong chuyen thanh String ma duoc gui len database duoi dang binary
+- Driver se tu dong chuyen doi dung kieu du lieu
+- Cau lenh SQL va du lieu duoc tach rieng
